@@ -14,13 +14,17 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
 
 ## What is in it
 
-- **Today.** The day on one page: a quote, a bit to practise, a French expression, the plan for mind and body, weather, prayer times, tasks and a short research digest.
+- **Today.** The day on one page: the plan for mind and body, weather, prayer times, tasks and a short research digest.
 - **Study.** A timer for focused sessions.
-- **Gym.** A split per day, sets logged in pounds, body weight over time, progress and history. Sunday is rest.
+- **Gym.** A split per day, sets logged in pounds, body weight over time, progress and history.
 - **French.** A bank of about a thousand words, practised as multiple choice, plus phrases to say out loud and situations.
 - **Chess.** An opening repertoire as a tree, a step-through that explains each move, and a board to play it.
-- **Read.** The books I am working through, each with its own cover, and the passages I am memorising.
-- **Also:** Career, Care, Bits and Content.
+- **Read.** The books I am working through, each with its own cover, and the passages I am applying to my life.
+- **Career.** The books I am working through, each with its own cover, and the passages I am applying to my life.
+- **Care.** The books I am working through, each with its own cover, and the passages I am applying to my life.
+- **Bits.** The books I am working through, each with its own cover, and the passages I am applying to my life.
+- **Content.** The books I am working through, each with its own cover, and the passages I am applying to my life.
+- **Quran.** The books I am working through, each with its own cover, and the passages I am applying to my life.
 
 ## See it
 
