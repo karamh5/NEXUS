@@ -6,4 +6,39 @@
   <img src="https://img.shields.io/badge/Python-e5e7eb?style=for-the-badge&logo=python&logoColor=white&labelColor=14181d" alt="Python">
 </p>
 
-<h3 align="center">One black-and-white web app for my day, with computer vision and a voice game planned.</h3>
+<h3 align="center">Study, training, language, chess, reading and the daily plan in one black-and-white app.</h3>
+
+<p align="center"><img src="assets/chess-learn.jpg" alt="The Chess section: a position on the board with the reason for the move beside it" width="100%"></p>
+
+NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is its own section, one at a time, in black and white with nothing decorative. Every log lives in the app's own database, so nothing sits in a notes file or a spreadsheet somewhere else.
+
+## What is in it
+
+- **Today.** The day on one page: a quote, a bit to practise, a French expression, the plan for mind and body, weather, prayer times, tasks and a short research digest.
+- **Study.** A timer for focused sessions.
+- **Gym.** A split per day, sets logged in pounds, body weight over time, progress and history. Sunday is rest.
+- **French.** A bank of about a thousand words, practised as multiple choice, plus phrases to say out loud and situations.
+- **Chess.** An opening repertoire as a tree, a step-through that explains each move, and a board to play it.
+- **Read.** The books I am working through, each with its own cover, and the passages I am memorising.
+- **Also:** Career, Care, Bits and Content.
+
+## See it
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/chess-tree.jpg" alt="The Chess repertoire tree"><br><sub><b>Chess.</b> Every reply to 1.e4, ranked by how much it matters.</sub></td>
+    <td width="50%"><img src="assets/read.jpg" alt="The Read shelf"><br><sub><b>Read.</b> The shelf, with a cover for each book and what to memorise.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/gym.jpg" alt="The Gym log"><br><sub><b>Gym.</b> Pick the day's split, log it, track it.</sub></td>
+    <td width="50%"><img src="assets/french.jpg" alt="French practice"><br><sub><b>French.</b> A card, four answers, and a bank that keeps growing.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/study.jpg" alt="The Study timer"><br><sub><b>Study.</b> Set the minutes and start.</sub></td>
+    <td width="50%"><img src="assets/research.jpg" alt="The daily research digest"><br><sub><b>Research.</b> A short digest at the bottom of Today.</sub></td>
+  </tr>
+</table>
+
+## How it is built
+
+A single page of HTML and JavaScript, with one file per section. A scheduled Python job writes each morning's plan into the app's database, and the Today page reads it from there.
