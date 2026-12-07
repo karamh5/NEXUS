@@ -24,7 +24,7 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
 - **Bits.** Short comedy bits.
 - **Content.** A piano chord finder for any song of choice and a French meme generator for social media.
 - **Read.** The books I am working through, each with its own cover, and the passages I am applying to my life.
-- **Quran.** Quran reading and memorizing with a game to keep god present in my daily life.
+- **Dhikr.** Remembrance of God's blessing and to keep God present in my daily life.
 
 
 ## See it
