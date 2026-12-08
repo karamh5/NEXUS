@@ -44,7 +44,7 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
   </tr>
   <tr>
     <td width="50%"><img src="assets/food.jpg" alt="The Log food tab"><br><sub><b>Log food.</b> Grams, cups, tablespoons and scoops against a daily target.</sub></td>
-    <td width="50%"></td>
+    <td width="50%"><img src="assets/dhikr.jpg" alt="The Dhikr hill climb"><br><sub><b>Dhikr.</b> Ninety-nine dhikr to the finish line.</sub></td>
   </tr>
 </table>
 
