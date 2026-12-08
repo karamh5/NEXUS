@@ -17,14 +17,14 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
 - **Today.** The day on one page: the plan for mind and body, weather, prayer times, tasks and a short research digest.
 - **Study.** A timer for focused sessions.
 - **Career.** The projects and applications I am working on.
-- **Gym.** A split per day, sets logged in pounds, body weight over time, progress and history.
+- **Gym.** A split per day, sets logged in pounds, a food log with calories and protein against daily targets, body weight over time, progress and history.
 - **Care.** The daily routine and what is in stock at home.
 - **French.** A bank of about a thousand words, practised as multiple choice, plus phrases to say out loud and situations.
 - **Chess.** An opening repertoire as a tree, a step-through that explains each move, and a board to play it.
 - **Bits.** Short comedy bits.
 - **Content.** A piano chord finder for any song of choice and a French meme generator for social media.
 - **Read.** The books I am working through, each with its own cover, and the passages I am applying to my life.
-- **Dhikr.** Remembrance of God's blessing and to keep God present in my daily life.
+- **Quran.** Quran reading and memorizing with a game to keep god present in my daily life.
 
 
 ## See it
@@ -41,6 +41,10 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
   <tr>
     <td width="50%"><img src="assets/study.jpg" alt="The Study timer"><br><sub><b>Study.</b> Set the minutes and start.</sub></td>
     <td width="50%"><img src="assets/research.jpg" alt="The daily research digest"><br><sub><b>Research.</b> A short digest at the bottom of Today.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/food.jpg" alt="The Log food tab"><br><sub><b>Log food.</b> Grams, cups, tablespoons and scoops against a daily target.</sub></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
