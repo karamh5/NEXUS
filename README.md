@@ -17,7 +17,7 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
 - **Today.** The day on one page: the plan for mind and body, weather, prayer times, tasks and a short research digest.
 - **Study.** A timer for focused sessions.
 - **Career.** The projects and applications I am working on.
-- **Gym.** A split per day, sets logged in pounds, a food log with calories and protein against daily targets, body weight over time, progress and history.
+- **Gym.** A split per day, sets logged in pounds, a food tab with calories and protein against daily targets, body weight over time, progress and history.
 - **Care.** The daily routine and what is in stock at home.
 - **French.** A bank of about a thousand words, practised as multiple choice, plus phrases to say out loud and situations.
 - **Chess.** An opening repertoire as a tree, a step-through that explains each move, and a board to play it.
@@ -43,7 +43,7 @@ NEXUS is a lifestyle tracker I open from my phone. Each part of my routine is it
     <td width="50%"><img src="assets/research.jpg" alt="The daily research digest"><br><sub><b>Research.</b> A short digest at the bottom of Today.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/food.jpg" alt="The Log food tab"><br><sub><b>Log food.</b> Grams, cups, tablespoons and scoops against a daily target.</sub></td>
+    <td width="50%"><img src="assets/food.jpg" alt="The Food tab"><br><sub><b>Food.</b> Type an amount in grams, cups, tablespoons or scoops, against a daily target.</sub></td>
     <td width="50%"><img src="assets/dhikr.jpg" alt="The Dhikr hill climb"><br><sub><b>Dhikr.</b> Ninety-nine dhikr to the finish line.</sub></td>
   </tr>
 </table>
